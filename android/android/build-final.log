@@ -1,0 +1,64 @@
+Initialized native services in: C:\Users\jkweb\.gradle\native
+Initialized jansi services in: C:\Users\jkweb\.gradle\native
+Received JVM installation metadata from 'C:\Users\jkweb\scoop\apps\openjdk17\current': {JAVA_HOME=C:\Users\jkweb\scoop\apps\openjdk17\current, JAVA_VERSION=17.0.2, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.2+8-86, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.2+8-86, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Checking if the launcher JVM can be re-used for build. To be re-used, the launcher JVM needs to match the parameters required for the build process: -XX:MaxMetaspaceSize=512m --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx2048m -Dfile.encoding=windows-1251 -Duser.country=RU -Duser.language=ru -Duser.variant
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\jkweb\.gradle\daemon\8.3 Command: C:\Users\jkweb\scoop\apps\openjdk17\current\bin\java.exe -XX:MaxMetaspaceSize=512m --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx2048m -Dfile.encoding=windows-1251 -Duser.country=RU -Duser.language=ru -Duser.variant -cp C:\Users\jkweb\.gradle\wrapper\dists\gradle-8.3-all\6en3ugtfdg5xnpx44z4qbwgas\gradle-8.3\lib\gradle-launcher-8.3.jar -javaagent:C:\Users\jkweb\.gradle\wrapper\dists\gradle-8.3-all\6en3ugtfdg5xnpx44z4qbwgas\gradle-8.3\lib\agents\gradle-instrumentation-agent-8.3.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.3
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 0.939 secs.
+The client will now receive all logging from the daemon (pid: 11752). The daemon log file: C:\Users\jkweb\.gradle\daemon\8.3\daemon-11752.out.log
+Daemon will be stopped at the end of the build 
+Using 16 worker leases.
+Received JVM installation metadata from 'C:\Users\jkweb\scoop\apps\openjdk17\current': {JAVA_HOME=C:\Users\jkweb\scoop\apps\openjdk17\current, JAVA_VERSION=17.0.2, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.2+8-86, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.2+8-86, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\jarvis-openclaude\projects\securemesh\android] as hierarchies to watch
+File system watching is active
+Starting Build
+Starting process 'command 'node''. Working directory: C:\jarvis-openclaude\projects\securemesh\android Command: node -e try {console.log(require('@react-native-community/cli').bin);} catch (e) {console.log(require('react-native/cli').bin);}
+Successfully started process 'command 'node''
+Starting process 'command 'node''. Working directory: C:\jarvis-openclaude\projects\securemesh\android Command: node C:\jarvis-openclaude\projects\securemesh\node_modules\@react-native-community\cli\build\bin.js config
+Successfully started process 'command 'node''
+Settings evaluated using settings file 'C:\jarvis-openclaude\projects\securemesh\android\settings.gradle'.
+Projects loaded. Root project using build file 'C:\jarvis-openclaude\projects\securemesh\android\build.gradle'.
+Included projects: [root project 'SecureMeshApp', project ':app']
+
+> Configure project :
+Evaluating root project 'SecureMeshApp' using build file 'C:\jarvis-openclaude\projects\securemesh\android\build.gradle'.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+Resource missing. [HTTP HEAD: https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.5.0/gradle-8.5.0.pom]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.5.0/gradle-8.5.0.pom]
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/com/facebook/react/react-native-gradle-plugin/0.75.4/react-native-gradle-plugin-0.75.4.pom]
+Resource missing. [HTTP GET: https://repo.maven.apache.org/maven2/com/facebook/react/react-native-gradle-plugin/0.75.4/react-native-gradle-plugin-0.75.4.pom]
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'SecureMeshApp'.
+> Could not resolve all files for configuration ':classpath'.
+   > Could not find com.android.tools.build:gradle:8.5.0.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.5.0/gradle-8.5.0.pom
+       - https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.5.0/gradle-8.5.0.pom
+     Required by:
+         project :
+   > Could not find com.facebook.react:react-native-gradle-plugin:0.75.4.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/facebook/react/react-native-gradle-plugin/0.75.4/react-native-gradle-plugin-0.75.4.pom
+       - https://repo.maven.apache.org/maven2/com/facebook/react/react-native-gradle-plugin/0.75.4/react-native-gradle-plugin-0.75.4.pom
+     Required by:
+         project :
+   > Could not find org.jetbrains.kotlin:kotlin-gradle-plugin:.
+     Required by:
+         project :
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5s
+Watched directory hierarchies: []

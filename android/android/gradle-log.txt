@@ -1,0 +1,27 @@
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'SecureMeshApp'.
+> Could not determine the dependencies of null.
+   > Could not resolve all task dependencies for configuration ':classpath'.
+      > Could not find com.android.tools.build:gradle:8.6.0.
+        Searched in the following locations:
+          - https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.6.0/gradle-8.6.0.pom
+          - https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.6.0/gradle-8.6.0.pom
+        Required by:
+            project :
+      > Could not find com.android.tools.build:gradle:8.6.0.
+        Searched in the following locations:
+          - https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.6.0/gradle-8.6.0.pom
+          - https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.6.0/gradle-8.6.0.pom
+        Required by:
+            project : > project :gradle-plugin:react-native-gradle-plugin
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1s
